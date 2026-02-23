@@ -21,6 +21,7 @@ export class Form implements OnInit {
     });
   }
 
-
-
+  get emailValid() {
+    return this.foo.controls['email'].invalid;
+  }
 }
